@@ -83,7 +83,9 @@ bronze_sales
 bronze_customers
 bronze_products
 ```
+## Lakehouse Structure
 
+![Lakehouse Structure](./architecture/lakehouse_structure.png)
 ---
 
 ## Silver Layer
@@ -140,6 +142,10 @@ Sources include:
 
 ## Step 2 - Data Transformation
 
+## Pyspark Transformation
+
+![Pyspark Transformation](./architecture/pyspark_transformations.png)
+
 Transformations are executed through notebooks and SQL processes.
 
 Examples:
@@ -158,6 +164,10 @@ Curated datasets are exposed through:
 - Lakehouse SQL Endpoint
 - Semantic Models
 - Power BI Reports
+
+## Semantic Model
+
+![Semantic Model](./architecture/semantic_model.png)
 
 ---
 
