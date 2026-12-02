@@ -127,6 +127,10 @@ Used directly by reporting and analytics solutions.
 
 # ETL / ELT Process
 
+## Orchestration
+
+![Semantic Model](./architecture/Retail_orchestration.png)
+
 ## Step 1 - Data Ingestion
 
 Source files are loaded through Fabric Data Factory pipelines into OneLake.
