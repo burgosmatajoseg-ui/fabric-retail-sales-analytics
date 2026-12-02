@@ -92,7 +92,7 @@ bronze_products
 
 Data cleansing and standardization.
 
-Processes
+Processes:
 
 - Data Quality Validation
 - Null Handling
