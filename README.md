@@ -83,9 +83,7 @@ bronze_sales
 bronze_customers
 bronze_products
 ```
-## Lakehouse Structure
 
-![Lakehouse Structure](./architecture/lakehouse_structure.png)
 ---
 
 ## Silver Layer
